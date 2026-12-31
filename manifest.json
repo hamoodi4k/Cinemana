@@ -1,0 +1,16 @@
+{
+  "id": "org.my.personal.addon",
+  "version": "1.0.0",
+  "name": "إضافتي الخاصة",
+  "description": "أفلامي ومسلسلاتي المختارة",
+  "resources": ["catalog", "stream"],
+  "types": ["movie"],
+  "idPrefixes": ["tt"],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "my_list",
+      "name": "قائمتي"
+    }
+  ]
+}
